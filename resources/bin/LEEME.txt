@@ -1,0 +1,4 @@
+OBSIDIAN OS 3.0 RC · Herramientas opcionales de Windows x64
+Coloca aquí ffmpeg.exe con gdigrab, libx264 y AAC, y PresentMon.exe de consola.
+Conserva las DLL de cada distribución si las necesita. Reinicia OBSIDIAN OS y abre Ajustes → Diagnóstico.
+Se consulta esta carpeta antes de las rutas de Windows. No se descargan herramientas al inicio.
